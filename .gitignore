@@ -1,0 +1,4 @@
+merklerex
+*.o
+data/20200601.csv
+.DS_Store
